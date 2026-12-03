@@ -84,7 +84,7 @@ export const parties: PartieAccueil[] = [
       "Et le plus agréable dans tout ça ? Une fois ton massage terminé, tu es déjà chez toi.",
     ],
     cta: { label: "Je choisis mon créneau" },
-    photo: { alt: "Christelle et son vélo Fernand sur les quais de Bayonne", src: "/images/christelle-fernand.jpg" },
+    photo: { alt: "Christelle et son vélo Fernand au bord de l'océan", src: "/images/christelle-fernand-ocean.jpg" },
     fond: "sable",
   },
 ];
