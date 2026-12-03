@@ -67,7 +67,7 @@ export const parties: PartieAccueil[] = [
       "Pas de massage standardisé, pas de jugement. Mes mains s'adaptent à tes besoins du moment.",
     ],
     cta: { label: "Je rencontre Christelle", href: "/a-propos/" },
-    photo: { alt: "Portrait de Christelle", src: "/images/christelle-portrait.jpg" },
+    photo: { alt: "Christelle devant sa table de massage, face à l'océan", src: "/images/christelle-table-ocean.jpg" },
     fond: "ivoire",
   },
   {
